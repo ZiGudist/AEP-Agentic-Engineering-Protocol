@@ -81,7 +81,7 @@ curl -fsSL https://get.docker.com | sh
 **6. Get the code:**
 
 ```bash
-git clone https://github.com/Ziadabdelsalam/AEP-Agentic-Engineering-Protocol.git /opt/aep
+git clone https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol.git /opt/aep
 ```
 
 **7. Create the settings file with a random signup code:**
@@ -131,7 +131,7 @@ You need Node.js 22.13 or newer, and Claude Code.
 **12. Get the `aep` command.** There are no dependencies to install:
 
 ```bash
-git clone https://github.com/Ziadabdelsalam/AEP-Agentic-Engineering-Protocol.git
+git clone https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol.git
 ```
 
 ```bash
@@ -141,7 +141,7 @@ cd AEP-Agentic-Engineering-Protocol && npm link
 **13. Install the plugin.** It does nothing in a repo until you opt that repo in:
 
 ```bash
-claude plugin marketplace add Ziadabdelsalam/AEP-Agentic-Engineering-Protocol
+claude plugin marketplace add ZiGudist/AEP-Agentic-Engineering-Protocol
 ```
 
 ```bash
@@ -233,7 +233,7 @@ You merge its branch when you're happy with it, then clean up with `git worktree
 You don't need a server for this. Clone the repo and start the hub, which prints a signup code:
 
 ```bash
-git clone https://github.com/Ziadabdelsalam/AEP-Agentic-Engineering-Protocol.git
+git clone https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol.git
 ```
 
 ```bash

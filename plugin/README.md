@@ -9,11 +9,11 @@ Nothing is shared until you run `aep join` in a repo, and posts contain summarie
 Install it with:
 
 ```bash
-claude plugin marketplace add Ziadabdelsalam/AEP-Agentic-Engineering-Protocol
+claude plugin marketplace add ZiGudist/AEP-Agentic-Engineering-Protocol
 ```
 
 ```bash
 claude plugin install aep@aep
 ```
 
-The [repository README](https://github.com/Ziadabdelsalam/AEP-Agentic-Engineering-Protocol) covers the rest of the setup.
+The [repository README](https://github.com/ZiGudist/AEP-Agentic-Engineering-Protocol) covers the rest of the setup.
